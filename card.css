@@ -1,0 +1,78 @@
+body {
+    margin: 20px;
+    /*
+    Challenge:
+    Find a web safe font you like, and add it 
+    to your card.
+    */
+
+
+ 
+  font-family: "Bungee Spice", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+
+
+    text-shadow: 3px 3px 10px;
+    
+}
+.pehlatext:hover{
+    transition: all, 1s;
+    color: whitesmoke;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: underline orangered;
+    text-shadow: 3px 3px 15px;
+    
+}
+    
+.avatar {
+    width: 150px;
+    border: 2px dashed whitesmoke;
+    border-radius:100px;
+}
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: #ddebf8;
+    color: whitesmoke;
+    text-decoration: underline;
+    background: url(murga.webp);
+    }
+    .avatar:hover{
+        border-radius: 0;
+        transition: border-radius, 0.6s;
+        border:solid orangered;
+        
+    /*
+    Challenge:
+    Find a color palette you like on Coolors.co
+    and use it in your business card.
+     */
+}
+
+.border-blue {
+    border: 1px dotted blue;
+}
+/*
+Stretch goals:
+Find other ways you can personalize 
+the design of your business card, e.g.:
+- change the border(s)
+- add border radius
+- shuffle the layout
+- shadows        🤯
+- hover effects  🤯🤯
+- animations     🤯🤯🤯
+*/
+
+/*
+Final challenge:
+Download the code to your local computer and place it
+in a folder called "business-card"
+*/
